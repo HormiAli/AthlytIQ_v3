@@ -1,0 +1,21 @@
+Nom,Player_Name,Team,League,Position,Age,Match_Date,Next_Match_Date,Fatigue_Level,Primary_Fatigue_Driver,AthltyQ_Fatigue_Index,Charge_Score,Recovery_Score,Intensity_Score,Medical_Fragility_Score,Medical_Data_Quality_Flag
+César Azpilicueta,César Azpilicueta,Sevilla,LaLiga,CB,36.0,2026-03-15,2026-03-21,yellow,Medical,51.908,48.458,44.25,49.865,77.53,available
+Cristiano Ronaldo,Cristiano Ronaldo,Al-Nassr,SaudiProLeague,CF,41.0,2026-05-07,2026-05-12,red,Medical,55.678,57.691,45.75,52.463,76.868,available
+Trent Alexander-Arnold,Trent Alexander-Arnold,Real Madrid,LaLiga,RB,27.0,2026-05-03,2026-05-10,orange,Medical,54.12,56.654,39.188,55.615,76.427,available
+Ben Davies,Ben Davies,Oxford United,Championship,CB,30.0,2026-02-07,2026-02-10,yellow,Medical,50.326,37.028,62.125,36.503,76.361,available
+Jeremie Frimpong,Jeremie Frimpong,Liverpool,Premier,RB,25.0,2026-04-19,2026-04-25,orange,Medical,53.332,46.02,45.188,58.246,76.057,available
+Leo Sauer,Leo Sauer,Feyenoord,Eredivisie,LW,20.0,2026-03-22,2026-03-26,normal,Medical,45.568,41.975,35.0,44.62,75.469,available
+Jonas Wind,Jonas Wind,Vfl Wolfsburg,Bundesliga,CF,27.0,2026-03-21,2026-04-04,normal,Medical,41.214,35.819,29.75,41.091,75.137,available
+João Pedro,João Pedro,Chelsea,Premier,Unknown,24.0,2026-04-12,2026-04-26,normal,Medical,48.303,48.387,30.75,53.172,75.123,available
+Pablo Barrios,Pablo Barrios,Atletico Madrid,LaLiga,CM,22.0,2026-04-22,2026-04-25,normal,Medical,50.048,37.205,57.438,41.746,74.79,available
+Farouck Adekami,Farouck Adekami,Royal Antwerp FC,ProLeague,AM,20.0,2026-05-03,2026-05-10,normal,Medical,49.622,50.519,41.75,42.949,74.691,available
+Yussuf Poulsen,Yussuf Poulsen,Hamburger Sv,Bundesliga,CF,31.0,2026-05-02,2026-05-10,normal,Medical,44.209,44.139,25.0,49.238,74.389,available
+Pedri,Pedri,Barcelona,LaLiga,CM,23.0,2026-05-02,2026-05-10,red,Medical,56.2,62.32,41.625,55.482,74.304,available
+João Neves,João Neves,Paris Saint Germain,Ligue 1,CM,21.0,2026-04-25,2026-04-28,yellow,Medical,51.759,40.074,66.438,34.899,73.874,available
+Jules Koundé,Jules Koundé,Barcelona,LaLiga,RB,27.0,2026-04-25,2026-05-10,normal,Medical,47.423,39.606,38.438,51.719,73.87,available
+Dean Huijsen,Dean Huijsen,Real Madrid,LaLiga,CB,21.0,2026-05-03,2026-05-10,normal,Medical,45.218,42.363,39.188,38.759,73.749,available
+Ali Lajami,Ali Lajami,Al-Hilal,SaudiProLeague,CB,30.0,2026-05-08,2026-05-12,yellow,Medical,52.635,39.378,53.062,55.365,73.745,available
+Éder Militão,Éder Militão,Real Madrid,LaLiga,CB,28.0,2026-04-15,2026-04-21,yellow,Medical,51.987,43.476,48.75,53.048,73.718,available
+Hakan Çalhanoğlu,Hakan Çalhanoğlu,Inter,SerieA,DM,32.0,2026-04-26,2026-05-03,red,Medical,56.661,57.731,50.0,53.338,73.384,available
+Casper Nielsen,Casper Nielsen,Standard Liège,ProLeague,CM,32.0,2026-05-03,2026-05-08,red,Medical,55.717,58.452,48.25,51.108,72.863,available
+Frenkie de Jong,Frenkie de Jong,Barcelona,LaLiga,CM,28.0,2026-05-02,2026-05-10,normal,Medical,46.993,47.21,41.625,37.663,72.846,available

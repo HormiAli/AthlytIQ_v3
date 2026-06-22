@@ -1,0 +1,426 @@
+Nom,Player_Name,Team,League,Position,Age,Match_Date,Next_Match_Date,Fatigue_Level,Primary_Fatigue_Driver,AthltyQ_Fatigue_Index,Charge_Score,Recovery_Score,Intensity_Score,Medical_Fragility_Score,Medical_Data_Quality_Flag
+Folarin Balogun,Folarin Balogun,As Monaco,Ligue 1,CF,24.0,2026-04-19,2026-04-25,yellow,Charge,52.943,63.269,40.5,55.498,52.918,available
+Pierre-Emerick Aubameyang,Pierre-Emerick Aubameyang,Olympique De Marseille,Ligue 1,CF,36.0,2026-04-18,2026-04-26,yellow,Charge,52.938,68.641,38.625,55.17,46.435,available
+Dominik Szoboszlai,Dominik Szoboszlai,Liverpool,Premier,AM,25.0,2026-04-19,2026-04-25,yellow,Charge,52.937,63.56,45.188,57.796,39.095,available
+Sam Lammers,Sam Lammers,Fc Twente,Eredivisie,CF,29.0,2026-05-03,2026-05-10,yellow,Charge,52.935,66.127,41.25,53.553,48.89,available
+Adilson Malanda,Adilson Malanda,Middlesbrough,Championship,CB,24.0,2026-05-09,2026-05-12,yellow,Recovery,52.934,54.846,56.125,52.302,43.782,available
+Marcus Tavernier,Marcus Tavernier,Bournemouth,Premier,AM,27.0,2026-04-18,2026-04-22,yellow,Charge,52.932,62.828,43.312,53.982,50.626,available
+Ruben Vargas,Ruben Vargas,Sevilla,LaLiga,LW,27.0,2026-04-23,2026-04-26,yellow,Medical,52.925,52.486,49.188,51.669,63.368,available
+Kamiel Van de Perre,Kamiel Van de Perre,Royale Union Saint-Gilloise,ProLeague,CM,22.0,2026-05-02,2026-05-10,yellow,Charge,52.923,55.607,50.25,53.432,52.051,available
+Caleb Taylor,Caleb Taylor,Millwall,Championship,CB,23.0,2026-04-18,2026-04-21,yellow,Charge,52.914,56.94,53.125,52.231,45.577,available
+Nuno Tavares,Nuno Tavares,Lazio,SerieA,LB,26.0,2026-05-04,2026-05-09,yellow,Intensity,52.907,58.644,45.75,59.316,45.069,available
+Marin Petkov,Marin Petkov,Al-Taawoun,SaudiProLeague,RW,22.0,2026-05-03,2026-05-11,yellow,Charge,52.899,59.6,47.1,54.853,47.837,available
+Oussama El Azzouzi,Oussama El Azzouzi,Auxerre,Ligue 1,DM,24.0,2026-01-23,2026-02-01,yellow,Medical,52.895,57.891,39.5,58.208,60.842,available
+Alessio Romagnoli,Alessio Romagnoli,Lazio,SerieA,CB,31.0,2026-05-04,2026-05-09,yellow,Charge,52.892,59.397,45.75,53.91,52.467,available
+Pascal Struijk,Pascal Struijk,Leeds United,Premier,CB,26.0,2026-04-22,2026-04-26,yellow,Intensity,52.869,57.007,47.062,59.622,44.949,available
+Henok Teklab,Henok Teklab,Oud-Heverlee Leuven,ProLeague,LW,27.0,2026-05-02,2026-05-08,yellow,Charge,52.865,56.337,49.75,52.168,53.311,available
+Brian De Keersmaecker,Brian De Keersmaecker,Oxford United,Championship,DM,26.0,2026-01-20,2026-01-24,yellow,Charge,52.86,59.206,47.812,55.231,46.309,available
+Nathan Tella,Nathan Tella,Bayer 04 Leverkusen,Bundesliga,RW,26.0,2026-04-25,2026-05-02,yellow,Recovery,52.821,54.784,56.25,47.62,50.706,available
+Sondre Tronstad,Sondre Tronstad,Blackburn Rovers,Championship,CM,30.0,2026-02-20,2026-02-24,yellow,Charge,52.809,62.579,45.562,54.567,44.834,available
+Svante Ingelsson,Svante Ingelsson,Sheffield Wednesday,Championship,CM,27.0,2026-04-06,2026-04-11,yellow,Charge,52.78,62.455,45.0,54.855,45.532,available
+Matheus Nunes,Matheus Nunes,Manchester City,Premier,RB,27.0,2026-04-22,2026-04-25,yellow,Recovery,52.773,53.4,59.125,50.195,43.112,available
+Nicolò Barella,Nicolò Barella,Inter,SerieA,CM,29.0,2026-05-03,2026-05-09,yellow,Charge,52.771,60.761,44.0,56.99,47.302,available
+Jaka Bijol,Jaka Bijol,Leeds United,Premier,CB,27.0,2026-04-22,2026-04-26,yellow,Charge,52.764,58.19,47.062,54.578,50.295,available
+Milan Borjan,Milan Borjan,Al-Riyadh,SaudiProLeague,GK,38.0,2026-05-04,2026-05-10,yellow,Charge,52.761,60.494,45.75,57.392,43.6,available
+Nikola Krstović,Nikola Krstović,Atalanta,SerieA,CF,26.0,2026-05-02,2026-05-10,yellow,Charge,52.755,60.303,48.25,54.284,44.124,available
+Evanilson,Evanilson,Bournemouth,Premier,CF,26.0,2026-04-18,2026-04-22,yellow,Charge,52.749,63.701,43.25,56.485,43.618,available
+Ilias Sebaoui,Ilias Sebaoui,Sint-Truidense VV,ProLeague,LW,24.0,2026-05-02,2026-05-09,yellow,Intensity,52.746,55.836,49.0,64.18,35.0,missing_history
+Akor Adams,Akor Adams,Sevilla,LaLiga,CF,26.0,2026-04-23,2026-04-26,yellow,Charge,52.73,57.551,49.188,53.678,48.595,available
+Zakaria El Ouahdi,Zakaria El Ouahdi,KRC Genk,ProLeague,RB,24.0,2026-05-02,2026-05-10,yellow,Charge,52.723,57.967,46.385,55.132,50.901,available
+Jayson Molumby,Jayson Molumby,West Bromwich Albion,Championship,CM,26.0,2026-04-21,2026-04-25,yellow,Charge,52.721,60.707,47.812,52.236,47.375,available
+Martín Satriano,Martín Satriano,Getafe,LaLiga,CF,25.0,2026-05-03,2026-05-10,yellow,Charge,52.714,66.301,39.938,56.63,44.564,available
+Scott Twine,Scott Twine,Bristol City,Championship,AM,26.0,2026-04-25,2026-05-02,yellow,Charge,52.71,60.75,46.875,56.019,42.783,available
+Brodie Spencer,Brodie Spencer,Oxford United,Championship,RB,22.0,2026-04-25,2026-05-02,yellow,Medical,52.703,51.694,46.875,51.589,68.233,available
+Dodô,Dodô,Fiorentina,SerieA,RB,27.0,2026-05-04,2026-05-10,yellow,Charge,52.677,59.902,40.75,55.422,57.507,available
+Stanislav Lobotka,Stanislav Lobotka,Napoli,SerieA,DM,31.0,2026-05-02,2026-05-11,yellow,Medical,52.668,57.55,38.25,55.038,67.793,available
+Lucien Agoumé,Lucien Agoumé,Sevilla,LaLiga,DM,24.0,2026-04-23,2026-04-26,yellow,Charge,52.668,59.174,49.0,53.34,45.871,available
+Edan Diop,Edan Diop,Cercle Brugge,ProLeague,CM,21.0,2026-04-24,2026-05-01,yellow,Charge,52.658,58.64,50.0,53.637,44.379,available
+Marvin Pieringer,Marvin Pieringer,1 Fc Heidenheim,Bundesliga,CF,26.0,2026-05-02,2026-05-10,yellow,Charge,52.657,59.897,43.25,51.631,58.7,available
+Cameron Pring,Cameron Pring,Bristol City,Championship,LB,28.0,2026-04-21,2026-04-25,yellow,Medical,52.649,54.15,45.75,49.103,69.352,available
+Jason van Duiven,Jason van Duiven,Lommel SK,ProLeague,CF,21.0,2026-05-02,2026-05-09,yellow,Charge,52.639,57.624,47.0,55.248,49.598,available
+Will Lankshear,Will Lankshear,Oxford United,Championship,CF,21.0,2026-04-25,2026-05-02,yellow,Charge,52.638,65.216,45.844,56.281,35.0,missing_history
+Ali Lajami,Ali Lajami,Al-Hilal,SaudiProLeague,CB,30.0,2026-05-08,2026-05-12,yellow,Medical,52.635,39.378,53.062,55.365,73.745,available
+Joško Gvardiol,Joško Gvardiol,Manchester City,Premier,CB,24.0,2026-01-01,2026-01-04,yellow,Recovery,52.623,53.272,57.625,49.734,46.133,available
+Djibril Sidibé,Djibril Sidibé,Toulouse,Ligue 1,RB,33.0,2026-04-21,2026-04-25,yellow,Intensity,52.608,51.042,53.25,59.351,43.219,available
+Ismaïla Sarr,Ismaïla Sarr,Crystal Palace,Premier,RW,28.0,2026-04-20,2026-04-25,yellow,Charge,52.582,61.402,47.25,51.766,46.964,available
+Mika Godts,Mika Godts,Ajax,Eredivisie,LW,20.0,2026-05-02,2026-05-10,yellow,Medical,52.573,57.896,43.25,52.095,61.371,available
+Miguel Cubo,Miguel Cubo,Atletico Madrid,LaLiga,CF,,2026-04-22,2026-04-24,yellow,Recovery,52.553,53.364,62.5,50.175,35.0,missing_history
+Declan Rice,Declan Rice,Arsenal,Premier,CM,27.0,2026-04-25,2026-04-29,yellow,Charge,52.546,60.869,47.062,54.47,43.662,available
+Anthony Descotte,Anthony Descotte,Fc Volendam,Eredivisie,CF,22.0,2026-05-03,2026-05-10,yellow,Charge,52.53,57.746,45.0,54.282,54.234,available
+Dominic Calvert-Lewin,Dominic Calvert-Lewin,Leeds United,Premier,CF,29.0,2026-04-22,2026-04-26,yellow,Charge,52.526,62.328,47.75,53.238,41.285,available
+Amine Gouiri,Amine Gouiri,Olympique De Marseille,Ligue 1,CF,26.0,2026-04-10,2026-04-18,yellow,Charge,52.521,57.163,46.125,53.461,54.463,available
+Yerry Mina,Yerry Mina,Cagliari,SerieA,CB,31.0,2026-05-03,2026-05-09,yellow,Medical,52.52,58.122,42.0,52.01,63.203,available
+Esteban Lepaul,Esteban Lepaul,Stade Rennais,Ligue 1,CF,26.0,2026-04-19,2026-04-26,yellow,Charge,52.519,70.282,36.938,56.443,41.619,available
+Hugo Siquet,Hugo Siquet,Club Brugge KV,ProLeague,RB,23.0,2026-05-03,2026-05-09,yellow,Intensity,52.515,47.276,49.615,67.362,44.049,available
+Ainsley Maitland-Niles,Ainsley Maitland-Niles,Olympique Lyonnais,Ligue 1,RB,28.0,2026-04-19,2026-04-25,yellow,Charge,52.515,56.635,46.75,54.738,52.102,available
+Rúben Neves,Rúben Neves,Al-Hilal,SaudiProLeague,Unknown,29.0,2026-05-08,2026-05-12,yellow,Charge,52.515,59.183,53.062,54.364,35.0,missing_history
+Theo Hernández,Theo Hernández,Al-Hilal,SaudiProLeague,Unknown,28.0,2026-05-08,2026-05-12,yellow,Charge,52.478,58.984,53.062,54.456,35.0,missing_history
+Sergej Milinković-Savić,Sergej Milinković-Savić,Al-Hilal,SaudiProLeague,Unknown,31.0,2026-05-08,2026-05-12,yellow,Charge,52.469,59.567,53.062,53.721,35.0,missing_history
+Javi Galán,Javi Galán,Osasuna,LaLiga,LB,31.0,2026-05-02,2026-05-08,yellow,Charge,52.461,58.985,47.062,56.537,43.412,available
+Anis Hadj Moussa,Anis Hadj Moussa,Feyenoord,Eredivisie,RW,24.0,2026-05-03,2026-05-10,yellow,Charge,52.451,59.415,41.25,53.886,58.533,available
+Jefferson Lerma,Jefferson Lerma,Crystal Palace,Premier,DM,31.0,2026-04-20,2026-04-25,yellow,Intensity,52.45,50.024,48.75,63.734,45.898,available
+Alex Baena,Alex Baena,Atletico Madrid,LaLiga,LW,24.0,2026-05-05,2026-05-09,yellow,Recovery,52.433,45.696,58.125,51.364,56.307,available
+Ismaelo Ganiou,Ismaelo Ganiou,Rc Lens,Ligue 1,CB,21.0,2026-04-21,2026-04-24,yellow,Recovery,52.427,56.984,57.438,51.404,35.0,missing_history
+Vinicius Júnior,Vinicius Júnior,Real Madrid,LaLiga,LW,25.0,2026-05-03,2026-05-10,yellow,Charge,52.426,66.859,39.188,55.641,44.682,available
+Thom van Bergen,Thom van Bergen,Fc Groningen,Eredivisie,CF,22.0,2026-05-02,2026-05-10,yellow,Charge,52.426,68.524,42.375,55.624,35.0,missing_history
+Aron Dønnum,Aron Dønnum,Toulouse,Ligue 1,RM,28.0,2026-04-21,2026-04-25,yellow,Charge,52.409,59.269,51.875,54.496,36.28,available
+Bryan Heynen,Bryan Heynen,KRC Genk,ProLeague,CM,29.0,2026-05-02,2026-05-10,yellow,Charge,52.405,60.288,49.25,52.256,43.198,available
+Manuel Locatelli,Manuel Locatelli,Juventus,SerieA,DM,28.0,2026-05-03,2026-05-09,yellow,Charge,52.38,60.477,46.75,52.887,46.605,available
+Amos Pieper,Amos Pieper,Sv Werder Bremen,Bundesliga,CB,28.0,2026-05-02,2026-05-09,yellow,Medical,52.377,49.958,45.75,58.77,59.816,available
+Axel Henriksson,Axel Henriksson,Blackburn Rovers,Championship,CM,24.0,2026-01-17,2026-01-20,yellow,Recovery,52.377,55.041,56.875,54.208,35.0,missing_history
+Mikey Johnston,Mikey Johnston,West Bromwich Albion,Championship,LW,27.0,2026-02-24,2026-02-28,yellow,Intensity,52.371,57.189,47.25,58.804,42.253,available
+Dejan Kulusevski,Dejan Kulusevski,Tottenham Hotspur,Premier,AM,26.0,2025-05-08,2025-05-11,yellow,Recovery,52.366,50.06,62.125,45.38,49.101,available
+Ibrahim Maza,Ibrahim Maza,Bayer 04 Leverkusen,Bundesliga,AM,20.0,2026-05-02,2026-05-09,yellow,Charge,52.364,59.861,48.0,52.477,45.908,available
+Justin Kluivert,Justin Kluivert,Bournemouth,Premier,AM,27.0,2025-12-30,2026-01-03,yellow,Medical,52.36,53.139,47.812,53.829,57.45,available
+Carlos Forbs,Carlos Forbs,Club Brugge KV,ProLeague,RW,22.0,2026-05-03,2026-05-09,yellow,Charge,52.357,57.289,49.312,52.974,47.553,available
+Kim Min-jae,Kim Min-jae,Fc Bayern Munchen,Bundesliga,Unknown,29.0,2026-05-06,2026-05-09,yellow,Recovery,52.35,50.67,68.25,45.698,35.0,missing_history
+Keisuke Goto,Keisuke Goto,Sint-Truidense VV,ProLeague,CF,20.0,2026-05-02,2026-05-09,yellow,Charge,52.35,63.373,49.0,53.552,35.0,missing_history
+Alexis Claude-Maurice,Alexis Claude-Maurice,Fc Augsburg,Bundesliga,AM,27.0,2026-05-02,2026-05-09,yellow,Charge,52.348,60.22,45.0,53.134,49.989,available
+Emre Can,Emre Can,Borussia Dortmund,Bundesliga,CB,32.0,2026-02-25,2026-02-28,yellow,Medical,52.333,47.553,42.0,58.766,71.836,available
+Zico Buurmeester,Zico Buurmeester,Pec Zwolle,Eredivisie,CM,23.0,2026-05-03,2026-05-10,yellow,Medical,52.311,58.512,39.75,53.172,63.595,available
+Fabian Rieder,Fabian Rieder,Fc Augsburg,Bundesliga,AM,24.0,2026-05-02,2026-05-09,yellow,Charge,52.299,60.999,45.0,55.065,44.887,available
+Ibrahima Sissoko,Ibrahima Sissoko,Nantes,Ligue 1,DM,28.0,2026-04-22,2026-04-26,yellow,Intensity,52.288,47.167,54.25,56.514,51.563,available
+Philipp Treu,Philipp Treu,Sc Freiburg,Bundesliga,RB,25.0,2026-05-07,2026-05-10,yellow,Recovery,52.28,42.138,70.5,44.466,49.145,available
+Leonardo Balerdi,Leonardo Balerdi,Olympique De Marseille,Ligue 1,CB,27.0,2026-04-18,2026-04-26,yellow,Intensity,52.269,52.82,38.625,64.909,57.391,available
+Dominic Solanke,Dominic Solanke,Tottenham Hotspur,Premier,CF,28.0,2026-04-18,2026-04-25,yellow,Charge,52.26,61.865,39.0,53.408,57.655,available
+Yann Gboho,Yann Gboho,Toulouse,Ligue 1,LW,25.0,2026-04-12,2026-04-17,yellow,Charge,52.243,65.578,38.5,55.766,47.191,available
+Sebastian Nanasi,Sebastian Nanasi,Rc Strasbourg,Ligue 1,LM,23.0,2026-04-22,2026-04-26,yellow,Recovery,52.239,51.866,55.125,49.378,51.98,available
+Albian Hajdari,Albian Hajdari,Tsg Hoffenheim,Bundesliga,CB,22.0,2026-05-02,2026-05-09,yellow,Intensity,52.205,52.85,45.0,65.457,43.238,available
+Ricardo Pereira,Ricardo Pereira,Leicester City,Championship,RB,32.0,2026-04-24,2026-05-02,yellow,Charge,52.18,56.492,46.312,52.326,55.045,available
+Jake Cooper,Jake Cooper,Millwall,Championship,CB,31.0,2026-05-08,2026-05-11,yellow,Charge,52.145,56.94,56.875,51.004,35.0,missing_history
+Philipp Lienhart,Philipp Lienhart,Sc Freiburg,Bundesliga,CB,29.0,2026-05-07,2026-05-10,yellow,Recovery,52.14,47.733,70.75,29.661,61.202,available
+Franck Honorat,Franck Honorat,Borussia Mgladbach,Bundesliga,RW,29.0,2026-05-03,2026-05-09,yellow,Charge,52.134,61.162,43.875,54.839,46.092,available
+Maximilian Beier,Maximilian Beier,Borussia Dortmund,Bundesliga,CF,23.0,2026-05-03,2026-05-08,yellow,Charge,52.129,60.923,45.5,52.213,47.659,available
+Edmond Tapsoba,Edmond Tapsoba,Bayer 04 Leverkusen,Bundesliga,CB,27.0,2026-05-02,2026-05-09,yellow,Charge,52.12,57.913,48.0,52.234,48.587,available
+Angelo Fulgini,Angelo Fulgini,Al-Taawoun,SaudiProLeague,AM,29.0,2026-05-03,2026-05-11,yellow,Medical,52.112,54.673,43.219,55.143,59.723,available
+Joe Ward,Joe Ward,Derby County,Championship,Attack,30.0,2026-04-25,2026-05-02,yellow,Charge,52.11,60.494,50.438,54.321,35.0,missing_history
+Ousmane Diakité,Ousmane Diakité,West Bromwich Albion,Championship,DM,25.0,2026-04-25,2026-05-02,yellow,Charge,52.101,61.127,45.375,53.529,45.12,available
+Abdulelah Al-Amri,Abdulelah Al-Amri,Al-Nassr,SaudiProLeague,CB,29.0,2026-05-07,2026-05-12,yellow,Charge,52.097,56.894,45.75,51.558,56.097,available
+Imrân Louza,Imrân Louza,Watford,Championship,CM,27.0,2026-04-25,2026-05-02,yellow,Charge,52.071,59.936,46.875,53.514,44.329,available
+Enzo Boyomo,Enzo Boyomo,Osasuna,LaLiga,CB,24.0,2026-05-02,2026-05-08,yellow,Charge,52.066,57.438,45.0,53.637,52.835,available
+David Neres,David Neres,Napoli,SerieA,RW,29.0,2026-01-04,2026-01-14,yellow,Charge,52.065,63.195,37.0,58.713,48.855,available
+Julián Quiñones,Julián Quiñones,Al-Qadsiah,SaudiProLeague,CF,29.0,2026-05-03,2026-05-09,yellow,Charge,52.048,59.286,41.438,56.007,52.193,available
+Juanlu Sánchez,Juanlu Sánchez,Sevilla,LaLiga,RB,22.0,2026-04-23,2026-04-26,yellow,Charge,52.04,56.05,49.188,51.797,50.128,available
+Cristian Cásseres Jr.,Cristian Cásseres Jr.,Toulouse,Ligue 1,CM,26.0,2026-04-21,2026-04-25,yellow,Charge,52.032,58.673,49.125,55.718,38.423,available
+Josué Homawoo,Josué Homawoo,Standard Liège,ProLeague,CB,28.0,2026-05-03,2026-05-08,yellow,Intensity,52.022,46.998,45.25,61.751,59.398,available
+Leon Goretzka,Leon Goretzka,Fc Bayern Munchen,Bundesliga,CM,31.0,2026-05-06,2026-05-09,yellow,Recovery,52.011,52.148,68.5,38.413,41.419,available
+Martin Terrier,Martin Terrier,Bayer 04 Leverkusen,Bundesliga,LW,29.0,2026-03-17,2026-03-21,yellow,Recovery,52.004,51.21,59.25,46.84,47.704,available
+Saba Goglichidze,Saba Goglichidze,Watford,Championship,CB,21.0,2026-04-25,2026-05-02,yellow,Medical,52.003,56.433,40.875,51.574,66.111,available
+Dani Olmo,Dani Olmo,Barcelona,LaLiga,AM,28.0,2026-04-25,2026-05-10,yellow,Charge,52.002,65.296,38.438,52.373,51.925,available
+Nicolás Capaldo,Nicolás Capaldo,Hamburger Sv,Bundesliga,CB,27.0,2026-05-02,2026-05-10,yellow,Intensity,52.002,46.929,43.688,64.074,58.659,available
+Oso,Oso,Sevilla,LaLiga,GK,22.0,2026-04-23,2026-04-26,yellow,Intensity,51.993,54.023,49.188,56.14,46.631,available
+Éder Militão,Éder Militão,Real Madrid,LaLiga,CB,28.0,2026-04-15,2026-04-21,yellow,Medical,51.987,43.476,48.75,53.048,73.718,available
+Marcelo Brozović,Marcelo Brozović,Al-Nassr,SaudiProLeague,DM,33.0,2026-05-07,2026-05-12,yellow,Charge,51.984,56.804,45.75,53.564,52.179,available
+Julius Dirksen,Julius Dirksen,Go Ahead Eagles,Eredivisie,CB,23.0,2026-05-03,2026-05-10,yellow,Intensity,51.968,52.832,39.75,68.386,47.314,available
+João Félix,João Félix,Al-Nassr,SaudiProLeague,SS,26.0,2026-05-07,2026-05-12,yellow,Charge,51.965,56.372,47.812,56.142,44.496,available
+Jens Stage,Jens Stage,Sv Werder Bremen,Bundesliga,CM,29.0,2026-05-02,2026-05-09,yellow,Charge,51.944,58.101,45.75,51.868,52.143,available
+Rebocho,Rebocho,Al-Khaleej,SaudiProLeague,Unknown,31.0,2026-05-05,2026-05-09,yellow,Charge,51.929,58.47,53.062,52.879,35.0,missing_history
+Berat Djimsiti,Berat Djimsiti,Atalanta,SerieA,CB,33.0,2026-04-27,2026-05-02,yellow,Charge,51.929,56.225,47.75,52.858,50.145,available
+Arthur Atta,Arthur Atta,Udinese,SerieA,CM,23.0,2026-05-02,2026-05-09,yellow,Charge,51.928,59.232,44.25,51.95,52.643,available
+Mohamed Amoura,Mohamed Amoura,Vfl Wolfsburg,Bundesliga,CF,26.0,2026-04-25,2026-05-03,yellow,Medical,51.923,57.695,43.25,51.178,58.965,available
+Danel Sinani,Danel Sinani,Fc St Pauli,Bundesliga,AM,29.0,2026-05-03,2026-05-09,yellow,Charge,51.918,62.751,40.5,55.336,47.391,available
+Jon Martin,Jon Martin,Real Sociedad,LaLiga,CB,20.0,2026-05-04,2026-05-09,yellow,Charge,51.917,59.075,42.562,54.68,51.707,available
+Marcos Leonardo,Marcos Leonardo,Al-Hilal,SaudiProLeague,CF,23.0,2026-05-08,2026-05-12,yellow,Intensity,51.915,47.83,53.062,60.112,44.128,available
+Morgan Rogers,Morgan Rogers,Aston Villa,Premier,AM,23.0,2026-04-19,2026-04-25,yellow,Charge,51.913,59.016,48.938,55.056,38.418,available
+César Azpilicueta,César Azpilicueta,Sevilla,LaLiga,CB,36.0,2026-03-15,2026-03-21,yellow,Medical,51.908,48.458,44.25,49.865,77.53,available
+Florian Wirtz,Florian Wirtz,Liverpool,Premier,AM,23.0,2026-04-19,2026-04-25,yellow,Intensity,51.902,55.226,45.188,57.007,50.177,available
+Adnane Abid,Adnane Abid,Standard Liège,ProLeague,RW,22.0,2026-05-03,2026-05-08,yellow,Charge,51.89,56.93,44.625,52.589,55.177,available
+Habib Diarra,Habib Diarra,Sunderland,Premier,CM,22.0,2026-04-19,2026-04-24,yellow,Charge,51.885,56.981,42.0,56.422,53.899,available
+Ryan Hedges,Ryan Hedges,Blackburn Rovers,Championship,RW,30.0,2026-04-17,2026-04-22,yellow,Medical,51.881,54.62,45.0,48.59,65.651,available
+Joshua Kitolano,Joshua Kitolano,Sparta Rotterdam,Eredivisie,DM,25.0,2026-05-03,2026-05-10,yellow,Medical,51.879,52.836,38.75,60.68,61.556,available
+Caio Henrique,Caio Henrique,As Monaco,Ligue 1,LB,28.0,2026-02-28,2026-03-06,yellow,Charge,51.874,56.401,52.5,50.072,44.571,available
+Niklas Vesterlund,Niklas Vesterlund,Fc Utrecht,Eredivisie,RB,26.0,2026-05-02,2026-05-10,yellow,Medical,51.86,57.351,44.438,50.726,57.615,available
+Lloyd Kelly,Lloyd Kelly,Juventus,SerieA,CB,27.0,2026-05-03,2026-05-09,yellow,Charge,51.847,55.986,44.0,55.888,52.528,available
+Samir El Mourabet,Samir El Mourabet,Rc Strasbourg,Ligue 1,CM,20.0,2026-04-22,2026-04-26,yellow,Intensity,51.837,53.007,55.125,56.59,35.0,missing_history
+Harry Wilson,Harry Wilson,Fulham,Premier,RW,29.0,2026-04-18,2026-04-25,yellow,Charge,51.834,64.751,39.375,53.892,47.489,available
+Harry Winks,Harry Winks,Leicester City,Championship,DM,30.0,2026-04-24,2026-05-02,yellow,Charge,51.832,57.605,46.312,54.137,47.482,available
+Tjaronn Chery,Tjaronn Chery,Nec Nijmegen,Eredivisie,AM,37.0,2026-05-02,2026-05-10,yellow,Charge,51.803,60.74,46.25,52.292,44.223,available
+Alejandro Grimaldo,Alejandro Grimaldo,Bayer 04 Leverkusen,Bundesliga,LB,30.0,2026-05-02,2026-05-09,yellow,Charge,51.801,58.575,45.25,52.359,50.424,available
+Vedat Muriqi,Vedat Muriqi,Mallorca,LaLiga,CF,32.0,2026-04-21,2026-04-25,yellow,Charge,51.8,66.198,40.125,55.538,40.122,available
+Youssef Maziz,Youssef Maziz,Oud-Heverlee Leuven,ProLeague,AM,27.0,2026-04-25,2026-05-02,yellow,Charge,51.791,55.372,53.25,50.477,43.897,available
+Edo Kayembe,Edo Kayembe,Watford,Championship,CM,27.0,2026-04-25,2026-05-02,yellow,Charge,51.787,57.589,46.875,54.731,45.1,available
+Marwane Saadane,Marwane Saadane,Al-Fateh,SaudiProLeague,CB,34.0,2026-05-02,2026-05-06,yellow,Intensity,51.768,54.292,47.062,54.363,51.804,available
+João Neves,João Neves,Paris Saint Germain,Ligue 1,CM,21.0,2026-04-25,2026-04-28,yellow,Medical,51.759,40.074,66.438,34.899,73.874,available
+Tim Kleindienst,Tim Kleindienst,Borussia Mgladbach,Bundesliga,CF,30.0,2025-11-28,2025-12-02,yellow,Charge,51.759,62.192,48.25,38.486,60.034,available
+Daryl Dike,Daryl Dike,West Bromwich Albion,Championship,CF,25.0,2026-04-25,2026-05-02,yellow,Intensity,51.75,47.999,44.344,61.17,58.365,available
+Sergio Gómez,Sergio Gómez,Real Sociedad,LaLiga,LB,25.0,2026-05-04,2026-05-09,yellow,Intensity,51.742,58.956,41.625,60.748,42.538,available
+Tobias Lauritsen,Tobias Lauritsen,Sparta Rotterdam,Eredivisie,CF,28.0,2026-05-03,2026-05-10,yellow,Charge,51.741,68.385,36.75,54.252,44.253,available
+Valy Konaté,Valy Konaté,Cercle Brugge,ProLeague,LB,19.0,2026-05-01,2026-05-09,yellow,Medical,51.739,55.475,43.25,54.788,56.163,available
+Jordan Bos,Jordan Bos,Feyenoord,Eredivisie,LB,23.0,2026-05-03,2026-05-10,yellow,Medical,51.736,50.834,41.75,57.366,64.13,available
+Mohamed Ali Cho,Mohamed Ali Cho,Nice,Ligue 1,RW,22.0,2026-04-22,2026-04-26,yellow,Medical,51.734,52.323,49.125,50.096,58.501,available
+Morgan Gibbs-White,Morgan Gibbs-White,Nottingham Forest,Premier,AM,26.0,2026-04-19,2026-04-24,yellow,Charge,51.728,57.232,50.25,54.826,38.515,available
+Ben Cabango,Ben Cabango,Swansea City,Championship,CB,25.0,2026-04-25,2026-05-02,yellow,Charge,51.707,56.304,46.875,51.277,52.892,available
+Issa Soumaré,Issa Soumaré,Le Havre,Ligue 1,LW,25.0,2026-04-18,2026-04-26,yellow,Charge,51.689,65.578,41.5,53.066,41.993,available
+Germán Valera,Germán Valera,Elche,LaLiga,LW,24.0,2026-04-22,2026-04-26,yellow,Charge,51.671,65.319,38.625,55.302,44.414,available
+Nico Elvedi,Nico Elvedi,Borussia Mgladbach,Bundesliga,CB,29.0,2026-04-25,2026-05-03,yellow,Intensity,51.66,52.464,44.438,63.377,44.968,available
+Million Manhoef,Million Manhoef,Stoke City,Championship,RW,24.0,2026-04-25,2026-05-02,yellow,Charge,51.649,59.579,46.875,51.667,45.309,available
+Bryan Okoh,Bryan Okoh,Auxerre,Ligue 1,CB,22.0,2026-04-19,2026-04-25,yellow,Intensity,51.636,56.088,41.25,65.027,41.188,available
+Crysencio Summerville,Crysencio Summerville,West Ham United,Premier,LW,24.0,2026-04-20,2026-04-25,yellow,Charge,51.635,61.992,36.75,56.551,52.494,available
+George Campbell,George Campbell,West Bromwich Albion,Championship,CB,24.0,2026-04-25,2026-05-02,yellow,Charge,51.618,56.869,45.375,51.004,54.627,available
+Matija Frigan,Matija Frigan,Parma,SerieA,CF,23.0,2025-08-09,2025-08-17,yellow,Charge,51.615,65.053,43.25,51.723,41.29,available
+Eddie Nketiah,Eddie Nketiah,Crystal Palace,Premier,CF,26.0,2025-12-23,2025-12-28,yellow,Medical,51.608,51.926,52.25,48.567,54.754,available
+Zaydou Youssouf,Zaydou Youssouf,Al-Fateh,SaudiProLeague,Unknown,26.0,2026-05-06,2026-05-10,yellow,Charge,51.598,57.243,50.062,56.626,35.0,missing_history
+Yan Diomande,Yan Diomande,Rb Leipzig,Bundesliga,LW,19.0,2026-05-02,2026-05-09,yellow,Charge,51.59,62.185,39.288,55.318,48.788,available
+Nicolas Cozza,Nicolas Cozza,Nantes,Ligue 1,LB,27.0,2026-04-22,2026-04-26,yellow,Charge,51.588,61.363,49.875,52.55,33.86,available
+Luis Milla,Luis Milla,Getafe,LaLiga,CM,31.0,2026-05-03,2026-05-10,yellow,Charge,51.585,66.387,39.938,57.752,35.0,missing_history
+Abdoul Ouattara,Abdoul Ouattara,Rc Strasbourg,Ligue 1,RB,20.0,2026-04-22,2026-04-26,yellow,Intensity,51.58,51.018,48.25,56.731,50.782,available
+Iliman Ndiaye,Iliman Ndiaye,Everton,Premier,RW,26.0,2026-04-19,2026-04-25,yellow,Charge,51.576,66.169,37.688,57.525,40.253,available
+Kéres Masangu,Kéres Masangu,Patro Eisden Maasmechelen,ProLeague,DM,26.0,2026-04-23,2026-04-27,yellow,Intensity,51.575,52.835,47.769,55.957,49.362,available
+Ragnar Ache,Ragnar Ache,1 Fc Koln,Bundesliga,CF,27.0,2026-04-12,2026-04-17,yellow,Charge,51.574,61.4,45.5,50.878,45.231,available
+Nicolò Zaniolo,Nicolò Zaniolo,Udinese,SerieA,SS,26.0,2026-05-02,2026-05-09,yellow,Charge,51.573,58.415,44.438,51.348,52.535,available
+Jerry Yates,Jerry Yates,Sheffield Wednesday,Championship,CF,29.0,2026-04-25,2026-05-02,yellow,Charge,51.569,61.982,46.594,54.983,35.0,missing_history
+Cameron Puertas,Cameron Puertas,Sv Werder Bremen,Bundesliga,CM,27.0,2026-05-02,2026-05-09,yellow,Charge,51.563,60.967,45.75,54.512,39.468,available
+Jorg Schreuders,Jorg Schreuders,Fc Groningen,Eredivisie,LW,21.0,2026-05-02,2026-05-10,yellow,Charge,51.561,65.555,43.25,54.679,35.0,missing_history
+Ivan Toney,Ivan Toney,Al-Ahli,SaudiProLeague,CF,30.0,2026-05-06,2026-05-11,yellow,Charge,51.56,63.335,43.5,53.16,41.462,available
+Lyndon Dykes,Lyndon Dykes,Charlton Athletic,Championship,CF,30.0,2026-04-25,2026-05-02,yellow,Charge,51.554,57.732,46.594,52.291,47.888,available
+Federico Viñas,Federico Viñas,Real Oviedo,LaLiga,CF,27.0,2026-04-23,2026-04-26,yellow,Charge,51.542,55.415,49.938,52.157,45.977,available
+Sam Morsy,Sam Morsy,Bristol City,Championship,CM,34.0,2026-04-25,2026-05-02,yellow,Charge,51.541,58.187,46.875,53.253,44.728,available
+Iker Muñoz,Iker Muñoz,Osasuna,LaLiga,DM,23.0,2026-05-02,2026-05-08,yellow,Intensity,51.536,51.488,45.0,61.777,47.632,available
+Pedro Díaz,Pedro Díaz,Rayo Vallecano,LaLiga,CM,27.0,2026-04-23,2026-04-26,yellow,Recovery,51.529,49.871,61.188,51.844,35.0,missing_history
+Rasmus Nicolaisen,Rasmus Nicolaisen,Toulouse,Ligue 1,CB,29.0,2026-04-21,2026-04-25,yellow,Charge,51.519,56.85,49.125,50.828,46.8,available
+Niklas Dorsch,Niklas Dorsch,1 Fc Heidenheim,Bundesliga,DM,28.0,2026-05-02,2026-05-10,yellow,Intensity,51.503,48.6,43.25,68.555,45.396,available
+Mario Engels,Mario Engels,Heracles Almelo,Eredivisie,LW,32.0,2026-05-03,2026-05-10,yellow,Medical,51.502,52.55,45.0,48.702,67.076,available
+Alex Scott,Alex Scott,Bournemouth,Premier,CM,22.0,2026-04-18,2026-04-22,yellow,Charge,51.501,60.949,43.312,54.369,44.201,available
+Federico Bonazzoli,Federico Bonazzoli,Cremonese,SerieA,CF,28.0,2026-05-04,2026-05-10,yellow,Charge,51.49,66.819,38.5,52.563,45.026,available
+Valentin Rosier,Valentin Rosier,Osasuna,LaLiga,RB,29.0,2026-05-02,2026-05-08,yellow,Charge,51.482,59.628,45.0,54.184,43.654,available
+Moussa Niakhaté,Moussa Niakhaté,Olympique Lyonnais,Ligue 1,CB,30.0,2026-04-19,2026-04-25,yellow,Intensity,51.481,53.066,44.25,62.994,43.584,available
+Matías Fernández,Matías Fernández,Lille,Ligue 1,LW,,2026-04-18,2026-04-26,yellow,Charge,51.47,59.508,41.5,54.377,50.49,available
+Ilias Bronkhorst,Ilias Bronkhorst,Excelsior,Eredivisie,RB,29.0,2026-05-02,2026-05-10,yellow,Intensity,51.462,54.008,44.438,62.225,42.478,available
+Ramy Bensebaini,Ramy Bensebaini,Borussia Dortmund,Bundesliga,CB,31.0,2026-04-18,2026-04-26,yellow,Intensity,51.46,51.855,43.688,61.279,49.849,available
+Dimitris Kourbelis,Dimitris Kourbelis,Al-Khaleej,SaudiProLeague,Unknown,32.0,2026-05-05,2026-05-09,yellow,Intensity,51.455,54.575,53.062,55.653,35.0,missing_history
+Kamory Doumbia,Kamory Doumbia,Stade Brestois,Ligue 1,AM,23.0,2026-03-08,2026-03-14,yellow,Charge,51.454,59.351,41.25,58.183,44.855,available
+Cole Palmer,Cole Palmer,Chelsea,Premier,AM,24.0,2026-04-18,2026-04-26,yellow,Medical,51.449,55.237,40.312,51.208,66.545,available
+Pascal Groß,Pascal Groß,Brighton And Hove Albion,Premier,CM,34.0,2026-04-18,2026-04-21,yellow,Charge,51.448,54.854,54.625,48.798,42.695,available
+Ahmetcan Kaplan,Ahmetcan Kaplan,Nec Nijmegen,Eredivisie,CB,23.0,2026-04-12,2026-04-19,yellow,Intensity,51.437,49.933,41.75,69.187,44.233,available
+Lucas Gourna-Douath,Lucas Gourna-Douath,Le Havre,Ligue 1,DM,22.0,2026-04-18,2026-04-26,yellow,Charge,51.433,59.494,44.25,54.329,44.848,available
+Matías Vargas,Matías Vargas,Al-Fateh,SaudiProLeague,LW,29.0,2026-05-06,2026-05-10,yellow,Charge,51.432,54.541,50.2,48.559,52.463,available
+Ludovic Ajorque,Ludovic Ajorque,Stade Brestois,Ligue 1,CF,32.0,2026-04-19,2026-04-24,yellow,Charge,51.43,71.516,31.312,58.612,39.519,available
+Pedro Neto,Pedro Neto,Chelsea,Premier,RW,26.0,2026-04-21,2026-04-26,yellow,Charge,51.429,56.572,46.5,50.208,53.033,available
+Nadiem Amiri,Nadiem Amiri,1 Fsv Mainz 05,Bundesliga,CM,29.0,2026-05-03,2026-05-10,yellow,Medical,51.427,53.637,42.0,53.371,62.619,available
+Amine Sbai,Amine Sbai,Angers,Ligue 1,LW,25.0,2026-04-18,2026-04-25,yellow,Charge,51.423,64.294,42.25,54.26,39.3,available
+Michał Helik,Michał Helik,Oxford United,Championship,Unknown,30.0,2026-04-25,2026-05-02,yellow,Charge,51.422,63.603,44.812,54.59,35.0,missing_history
+Jacques Ekomié,Jacques Ekomié,Angers,Ligue 1,LB,22.0,2026-04-18,2026-04-25,yellow,Intensity,51.421,54.017,42.938,60.096,48.739,available
+Wenderson Galeno,Wenderson Galeno,Al-Ahli,SaudiProLeague,Unknown,28.0,2026-04-25,2026-04-29,yellow,Charge,51.415,58.378,49.312,55.432,35.0,missing_history
+Ben Brereton Díaz,Ben Brereton Díaz,Derby County,Championship,CF,27.0,2026-04-25,2026-05-02,yellow,Charge,51.412,59.91,44.344,53.411,45.22,available
+Sofiane Bendebka,Sofiane Bendebka,Al-Fateh,SaudiProLeague,Unknown,33.0,2026-05-06,2026-05-10,yellow,Charge,51.409,56.981,50.062,56.182,35.0,missing_history
+Jackson Irvine,Jackson Irvine,Fc St Pauli,Bundesliga,CM,33.0,2026-05-03,2026-05-09,yellow,Charge,51.402,61.257,40.312,53.718,50.014,available
+Anan Khalaili,Anan Khalaili,Royale Union Saint-Gilloise,ProLeague,RM,21.0,2026-05-02,2026-05-10,yellow,Charge,51.386,57.688,45.375,50.405,52.441,available
+Daniel Muñoz,Daniel Muñoz,Crystal Palace,Premier,RB,29.0,2026-04-20,2026-04-25,yellow,Charge,51.381,57.47,47.25,49.419,50.737,available
+Nico Schlotterbeck,Nico Schlotterbeck,Borussia Dortmund,Bundesliga,CB,26.0,2026-05-03,2026-05-08,yellow,Charge,51.375,57.913,44.625,52.506,49.911,available
+Christian Bassogog,Christian Bassogog,Al-Okhdood,SaudiProLeague,RW,30.0,2026-05-03,2026-05-12,yellow,Charge,51.373,61.02,46.65,55.286,35.0,missing_history
+Kenneth Taylor,Kenneth Taylor,Lazio,SerieA,CM,23.0,2026-05-04,2026-05-09,yellow,Charge,51.37,59.484,45.75,52.397,44.667,available
+Cameron Brannagan,Cameron Brannagan,Oxford United,Championship,CM,30.0,2026-04-25,2026-05-02,yellow,Charge,51.355,62.665,46.875,52.971,35.0,missing_history
+Tyrick Mitchell,Tyrick Mitchell,Crystal Palace,Premier,LB,26.0,2026-04-20,2026-04-25,yellow,Charge,51.35,60.131,47.5,55.489,34.591,available
+Matt Clarke,Matt Clarke,Derby County,Championship,CB,29.0,2026-04-25,2026-05-02,yellow,Charge,51.339,56.94,46.875,51.277,49.169,available
+Tiago Araújo,Tiago Araújo,KAA Gent,ProLeague,LB,25.0,2026-05-03,2026-05-10,yellow,Charge,51.336,56.564,48.0,52.619,45.415,available
+Robert-Jan Vanwesemael,Robert-Jan Vanwesemael,Sint-Truidense VV,ProLeague,RB,24.0,2026-05-02,2026-05-09,yellow,Charge,51.336,55.743,48.923,51.926,46.365,available
+Serge Gnabry,Serge Gnabry,Fc Bayern Munchen,Bundesliga,SS,30.0,2026-04-07,2026-04-15,yellow,Intensity,51.334,50.439,47.625,55.058,54.336,available
+Janik Haberer,Janik Haberer,1 Fc Union Berlin,Bundesliga,CM,32.0,2026-04-24,2026-05-02,yellow,Intensity,51.333,54.305,44.438,62.24,41.0,available
+Marcel Sabitzer,Marcel Sabitzer,Borussia Dortmund,Bundesliga,CM,32.0,2026-05-03,2026-05-08,yellow,Charge,51.333,55.993,44.625,52.756,53.055,available
+Arda Güler,Arda Güler,Real Madrid,LaLiga,AM,21.0,2026-04-15,2026-04-21,yellow,Charge,51.331,59.155,48.75,49.989,43.083,available
+Yannick Carrasco,Yannick Carrasco,Al-Shabab,SaudiProLeague,Unknown,32.0,2026-05-07,2026-05-11,yellow,Charge,51.324,57.375,50.062,55.369,35.0,missing_history
+Florian Lejeune,Florian Lejeune,Rayo Vallecano,LaLiga,CB,34.0,2026-04-16,2026-04-26,yellow,Charge,51.314,58.743,46.5,55.137,39.712,available
+Morten Frendrup,Morten Frendrup,Genoa,SerieA,DM,25.0,2026-05-02,2026-05-10,yellow,Charge,51.306,59.581,41.25,55.752,47.46,available
+Rafael Leão,Rafael Leão,Milan,SerieA,LW,26.0,2026-05-03,2026-05-10,yellow,Intensity,51.305,53.381,42.938,57.092,54.246,available
+Lance Duijvestijn,Lance Duijvestijn,Fortuna Sittard,Eredivisie,AM,27.0,2026-05-03,2026-05-10,yellow,Charge,51.301,57.548,41.75,52.003,56.737,available
+Othmane Maamma,Othmane Maamma,Watford,Championship,RW,20.0,2026-04-25,2026-05-02,yellow,Charge,51.3,58.06,46.875,52.353,44.878,available
+Chris Führich,Chris Führich,Vfb Stuttgart,Bundesliga,LW,28.0,2026-05-02,2026-05-09,yellow,Intensity,51.3,55.657,46.385,56.146,44.337,available
+Gvidas Gineitis,Gvidas Gineitis,Torino,SerieA,CM,22.0,2026-05-02,2026-05-08,yellow,Charge,51.279,55.738,45.0,52.924,52.175,available
+Senne Lynen,Senne Lynen,Sv Werder Bremen,Bundesliga,DM,27.0,2026-05-02,2026-05-09,yellow,Charge,51.277,56.822,46.0,51.264,50.763,available
+Jan Paul van Hecke,Jan Paul van Hecke,Brighton And Hove Albion,Premier,CB,25.0,2026-04-18,2026-04-21,yellow,Recovery,51.276,52.031,54.625,46.501,51.025,available
+Eric Bocat,Eric Bocat,Stoke City,Championship,Unknown,26.0,2026-04-25,2026-05-02,yellow,Charge,51.268,62.88,44.812,54.84,35.0,missing_history
+Kevin Van Den Kerkhof,Kevin Van Den Kerkhof,RC Sporting Charleroi,ProLeague,RB,30.0,2026-05-02,2026-05-10,yellow,Charge,51.266,56.849,46.385,53.206,46.627,available
+Édouard Michut,Édouard Michut,Fortuna Sittard,Eredivisie,CM,23.0,2026-03-14,2026-03-21,yellow,Charge,51.26,58.903,49.0,54.554,35.0,missing_history
+Cedric Hatenboer,Cedric Hatenboer,Sc Telstar,Eredivisie,DM,21.0,2026-05-02,2026-05-10,yellow,Intensity,51.255,53.838,38.0,63.785,51.713,available
+Kenan Yıldız,Kenan Yıldız,Juventus,SerieA,LW,21.0,2026-05-03,2026-05-09,yellow,Charge,51.252,58.532,44.25,54.425,45.407,available
+Francesco Camarda,Francesco Camarda,Lecce,SerieA,CF,18.0,2026-05-01,2026-05-09,yellow,Medical,51.25,50.213,41.25,59.191,60.088,available
+Vincent Janssen,Vincent Janssen,Royal Antwerp FC,ProLeague,CF,31.0,2026-04-25,2026-05-10,yellow,Charge,51.246,60.159,36.25,56.646,54.411,available
+Mathias Pereira Lage,Mathias Pereira Lage,Fc St Pauli,Bundesliga,LW,29.0,2026-04-11,2026-04-17,yellow,Charge,51.241,58.85,42.0,53.359,50.976,available
+Guido Rodríguez,Guido Rodríguez,Valencia,LaLiga,DM,32.0,2026-04-21,2026-04-25,yellow,Charge,51.236,62.071,39.25,54.034,48.871,available
+Nicolò Tresoldi,Nicolò Tresoldi,Club Brugge KV,ProLeague,CF,21.0,2026-05-03,2026-05-09,yellow,Intensity,51.232,51.951,49.75,61.885,35.0,missing_history
+Mohamed Simakan,Mohamed Simakan,Al-Nassr,SaudiProLeague,CB,26.0,2026-05-03,2026-05-12,yellow,Charge,51.23,56.987,43.5,50.981,55.591,available
+Nhoa Sangui,Nhoa Sangui,Paris Fc,Ligue 1,LB,20.0,2026-04-19,2026-04-26,yellow,Charge,51.226,61.272,39.188,53.675,51.132,available
+Jaden Heskey,Jaden Heskey,Sheffield Wednesday,Championship,CM,20.0,2026-04-25,2026-05-02,yellow,Charge,51.223,62.506,47.625,51.733,35.0,missing_history
+Mauro Arambarri,Mauro Arambarri,Getafe,LaLiga,CM,30.0,2026-05-03,2026-05-10,yellow,Charge,51.22,60.466,39.938,54.38,50.025,available
+Ayase Ueda,Ayase Ueda,Feyenoord,Eredivisie,CF,27.0,2026-05-03,2026-05-10,yellow,Charge,51.2,62.097,41.25,51.19,49.326,available
+Jack Grealish,Jack Grealish,Everton,Premier,LW,30.0,2026-01-07,2026-01-18,yellow,Charge,51.2,59.657,38.625,58.771,46.817,available
+John Buckley,John Buckley,Al-Kholood,SaudiProLeague,CM,26.0,2026-05-08,2026-05-12,yellow,Charge,51.191,56.434,47.75,51.838,46.509,available
+Mario Mitaj,Mario Mitaj,Al-Ittihad,SaudiProLeague,LB,22.0,2026-05-04,2026-05-10,yellow,Charge,51.19,60.044,42.75,54.795,44.355,available
+Daam Foulon,Daam Foulon,Royal Antwerp FC,ProLeague,LB,27.0,2026-05-03,2026-05-10,yellow,Medical,51.189,51.237,41.75,57.538,59.393,available
+Pape Moussa Fall,Pape Moussa Fall,RAAL La Louvière,ProLeague,CF,21.0,2026-05-03,2026-05-09,yellow,Charge,51.186,56.941,46.75,50.276,50.062,available
+Kaoru Mitoma,Kaoru Mitoma,Brighton And Hove Albion,Premier,LW,28.0,2026-04-18,2026-04-21,yellow,Medical,51.185,46.119,54.625,49.982,56.444,available
+Ben Wilmot,Ben Wilmot,Stoke City,Championship,CB,26.0,2026-02-28,2026-03-07,yellow,Charge,51.184,56.728,47.625,51.959,45.923,available
+Allan Saint-Maximin,Allan Saint-Maximin,Rc Lens,Ligue 1,LW,29.0,2026-04-21,2026-04-24,yellow,Recovery,51.168,46.598,59.25,43.906,56.246,available
+Dave Kwakman,Dave Kwakman,Fc Volendam,Eredivisie,CM,21.0,2026-03-08,2026-03-14,yellow,Charge,51.16,58.299,46.75,50.698,46.469,available
+Alan Browne,Alan Browne,Middlesbrough,Championship,CM,31.0,2026-05-09,2026-05-12,yellow,Recovery,51.158,52.321,56.125,46.623,46.455,available
+Ayman Yahya,Ayman Yahya,Al-Nassr,SaudiProLeague,LB,25.0,2026-05-07,2026-05-12,yellow,Intensity,51.157,42.095,47.812,61.746,58.322,available
+Nampalys Mendy,Nampalys Mendy,Watford,Championship,DM,33.0,2026-04-25,2026-05-02,yellow,Intensity,51.156,54.022,46.875,56.333,45.359,available
+Omar Mascarell,Omar Mascarell,Mallorca,LaLiga,DM,33.0,2026-04-21,2026-04-25,yellow,Charge,51.156,62.925,40.25,54.034,44.631,available
+Leon Avdullahu,Leon Avdullahu,Tsg Hoffenheim,Bundesliga,DM,22.0,2026-05-02,2026-05-09,yellow,Intensity,51.15,51.574,45.0,59.38,48.887,available
+Pape Diop,Pape Diop,Toulouse,Ligue 1,CM,22.0,2026-04-21,2026-04-25,yellow,Charge,51.146,55.511,49.125,51.69,45.549,available
+Antoine Griezmann,Antoine Griezmann,Atletico Madrid,LaLiga,SS,35.0,2026-05-05,2026-05-09,yellow,Recovery,51.133,48.898,58.125,45.841,50.438,available
+Noah Naujoks,Noah Naujoks,Excelsior,Eredivisie,AM,24.0,2026-05-02,2026-05-10,yellow,Charge,51.131,60.195,44.25,52.649,44.231,available
+Andrea Pinamonti,Andrea Pinamonti,Sassuolo,SerieA,CF,26.0,2026-05-03,2026-05-08,yellow,Charge,51.13,55.97,45.5,54.712,46.738,available
+Emmanuel Emegha,Emmanuel Emegha,Rc Strasbourg,Ligue 1,CF,23.0,2026-04-22,2026-04-26,yellow,Medical,51.129,48.53,47.625,47.502,69.38,available
+Fábio Vieira,Fábio Vieira,Hamburger Sv,Bundesliga,AM,25.0,2026-05-02,2026-05-10,yellow,Charge,51.115,60.506,43.25,52.304,46.081,available
+Adrien Thomasson,Adrien Thomasson,Rc Lens,Ligue 1,CM,32.0,2026-04-21,2026-04-24,yellow,Recovery,51.111,55.202,57.438,49.976,32.166,available
+Cheick Keita,Cheick Keita,RC Sporting Charleroi,ProLeague,Unknown,23.0,2026-05-02,2026-05-10,yellow,Charge,51.103,62.643,46.25,52.739,35.0,missing_history
+Marnon Busch,Marnon Busch,1 Fc Heidenheim,Bundesliga,RB,31.0,2026-04-25,2026-05-02,yellow,Charge,51.101,58.378,43.25,54.535,46.524,available
+James Justin,James Justin,Leeds United,Premier,RB,28.0,2026-04-22,2026-04-26,yellow,Charge,51.087,60.914,47.062,53.325,35.748,available
+Ismael Doukouré,Ismael Doukouré,Rc Strasbourg,Ligue 1,CB,22.0,2026-04-22,2026-04-26,yellow,Charge,51.069,56.768,47.625,51.289,46.191,available
+Largie Ramazani,Largie Ramazani,Valencia,LaLiga,LW,25.0,2026-04-21,2026-04-25,yellow,Charge,51.063,61.864,39.375,52.033,51.222,available
+Daniel Imray,Daniel Imray,West Bromwich Albion,Championship,Unknown,22.0,2026-04-25,2026-05-02,yellow,Charge,51.055,63.151,43.312,55.465,35.0,missing_history
+Jaydon Banel,Jaydon Banel,Derby County,Championship,LW,21.0,2026-04-25,2026-05-02,yellow,Charge,51.049,58.879,44.812,49.425,50.568,available
+Jay DaSilva,Jay DaSilva,Coventry City,Championship,LB,28.0,2026-04-21,2026-04-26,yellow,Charge,51.042,57.454,43.688,56.551,43.745,available
+Roggerio Nyakossi,Roggerio Nyakossi,Oud-Heverlee Leuven,ProLeague,CB,22.0,2026-05-02,2026-05-08,yellow,Charge,51.03,54.023,49.75,51.125,47.445,available
+Jørgen Strand Larsen,Jørgen Strand Larsen,Crystal Palace,Premier,CF,26.0,2026-04-20,2026-04-25,yellow,Charge,51.03,60.103,46.0,49.383,45.687,available
+Sami Ouaissa,Sami Ouaissa,Nec Nijmegen,Eredivisie,RM,21.0,2026-05-02,2026-05-10,yellow,Charge,51.023,60.352,41.625,53.357,47.268,available
+Jayden Bogle,Jayden Bogle,Leeds United,Premier,RB,25.0,2026-04-22,2026-04-26,yellow,Charge,51.015,56.815,47.062,51.51,46.496,available
+Oumar Solet,Oumar Solet,Udinese,SerieA,CB,26.0,2026-05-02,2026-05-09,yellow,Charge,51.013,57.51,44.25,52.782,48.597,available
+Derry Murkin,Derry Murkin,Derby County,Championship,LB,26.0,2026-04-18,2026-04-21,yellow,Charge,51.011,55.433,46.562,55.158,44.156,available
+Marten de Roon,Marten de Roon,Atalanta,SerieA,DM,35.0,2026-05-02,2026-05-10,yellow,Charge,51.006,54.565,48.25,52.231,47.355,available
+Noah Cadiou,Noah Cadiou,Lorient,Ligue 1,CM,27.0,2026-04-18,2026-04-26,yellow,Charge,50.988,59.424,42.375,54.08,46.189,available
+Pathé Ismaël Ciss,Pathé Ismaël Ciss,Rayo Vallecano,LaLiga,CM,32.0,2026-04-23,2026-04-26,yellow,Recovery,50.986,47.063,61.188,47.005,45.062,available
+Antonio Nusa,Antonio Nusa,Rb Leipzig,Bundesliga,LW,21.0,2026-05-02,2026-05-09,yellow,Charge,50.984,58.387,39.288,53.935,54.651,available
+Konstantinos Mavropanos,Konstantinos Mavropanos,West Ham United,Premier,CB,28.0,2026-04-20,2026-04-25,yellow,Intensity,50.971,54.462,37.5,64.148,48.971,available
+Lucas Schoofs,Lucas Schoofs,Lommel SK,ProLeague,CM,29.0,2026-05-02,2026-05-09,yellow,Charge,50.968,60.171,50.0,52.328,32.234,available
+Hans Vanaken,Hans Vanaken,Club Brugge KV,ProLeague,AM,33.0,2026-05-03,2026-05-09,yellow,Charge,50.965,56.108,49.75,47.643,48.646,available
+Fábio Martins,Fábio Martins,Al-Hazem,SaudiProLeague,LW,32.0,2026-05-02,2026-05-09,yellow,Charge,50.944,54.991,43.0,54.982,52.01,available
+Mehdi Léris,Mehdi Léris,Pisa,SerieA,RW,27.0,2026-05-01,2026-05-10,yellow,Charge,50.943,65.465,36.75,55.906,42.013,available
+Mateo Pellegrino,Mateo Pellegrino,Parma,SerieA,CF,25.0,2026-05-03,2026-05-10,yellow,Charge,50.931,66.151,38.75,54.546,38.832,available
+Saad Yaslam Balobaid,Saad Yaslam Balobaid,Al-Shabab,SaudiProLeague,Unknown,26.0,2026-05-03,2026-05-07,yellow,Charge,50.928,59.43,49.312,52.221,35.0,missing_history
+Santi Comesaña,Santi Comesaña,Villarreal,LaLiga,CM,29.0,2026-05-02,2026-05-10,yellow,Charge,50.921,65.771,39.375,56.51,35.0,missing_history
+Jorge Fernandes,Jorge Fernandes,Al-Fateh,SaudiProLeague,Unknown,29.0,2026-05-06,2026-05-10,yellow,Charge,50.917,56.746,50.062,54.5,35.0,missing_history
+Toni Martínez,Toni Martínez,Deportivo Alaves,LaLiga,CF,28.0,2026-04-21,2026-04-25,yellow,Charge,50.917,64.164,39.375,58.423,35.0,missing_history
+Matthew Pollock,Matthew Pollock,Watford,Championship,Unknown,24.0,2026-04-25,2026-05-02,yellow,Charge,50.916,62.645,44.812,53.715,35.0,missing_history
+Ali Al-Bulaihi,Ali Al-Bulaihi,Al-Shabab,SaudiProLeague,Unknown,36.0,2026-05-03,2026-05-07,yellow,Charge,50.913,59.468,49.312,52.114,35.0,missing_history
+Bashir Humphreys,Bashir Humphreys,Burnley,Premier,CB,23.0,2026-04-19,2026-04-22,yellow,Charge,50.912,55.63,51.625,45.601,48.903,available
+Bryan Linssen,Bryan Linssen,Nec Nijmegen,Eredivisie,CF,35.0,2026-05-02,2026-05-10,yellow,Charge,50.905,59.376,45.375,52.956,41.601,available
+Denis Zakaria,Denis Zakaria,As Monaco,Ligue 1,DM,29.0,2026-04-19,2026-04-25,yellow,Medical,50.9,54.655,42.5,50.886,60.216,available
+Jacobo Ramón,Jacobo Ramón,Como,SerieA,CB,21.0,2026-04-26,2026-05-02,yellow,Charge,50.898,54.994,49.0,49.482,48.864,available
+Bruno Fernandes,Bruno Fernandes,Manchester United,Premier,AM,31.0,2026-04-18,2026-04-27,yellow,Charge,50.889,63.481,38.25,52.82,47.762,available
+Adrián de la Fuente,Adrián de la Fuente,Levante Ud,LaLiga,CB,27.0,2026-04-23,2026-04-27,yellow,Charge,50.885,58.607,39.375,53.5,54.102,available
+Jerry Afriyie,Jerry Afriyie,RAAL La Louvière,ProLeague,CF,19.0,2026-05-03,2026-05-09,yellow,Charge,50.883,60.984,46.75,53.252,35.0,missing_history
+Kian Fitz-Jim,Kian Fitz-Jim,Ajax,Eredivisie,CM,22.0,2026-03-14,2026-03-22,yellow,Medical,50.881,41.491,46.25,61.249,61.641,available
+Armand Laurienté,Armand Laurienté,Sassuolo,SerieA,LW,27.0,2026-05-03,2026-05-08,yellow,Charge,50.88,65.426,42.562,53.469,34.104,available
+Jack Harrison,Jack Harrison,Fiorentina,SerieA,LW,29.0,2026-05-04,2026-05-10,yellow,Charge,50.879,63.524,41.25,55.541,37.077,available
+Brian Brobbey,Brian Brobbey,Sunderland,Premier,CF,24.0,2026-04-19,2026-04-24,yellow,Charge,50.878,60.22,41.5,52.548,48.17,available
+Strahinja Pavlović,Strahinja Pavlović,Milan,SerieA,CB,24.0,2026-05-03,2026-05-10,yellow,Charge,50.875,58.334,42.25,52.139,51.097,available
+Luke Ayling,Luke Ayling,Middlesbrough,Championship,RB,34.0,2026-05-09,2026-05-12,yellow,Recovery,50.868,54.583,56.125,48.178,37.408,available
+Nathaniel Phillips,Nathaniel Phillips,West Bromwich Albion,Championship,Unknown,29.0,2026-04-25,2026-05-02,yellow,Charge,50.866,62.519,43.312,55.465,35.0,missing_history
+Lloyd Jones,Lloyd Jones,Charlton Athletic,Championship,CB,30.0,2026-04-25,2026-05-02,yellow,Charge,50.862,56.554,47.625,51.004,45.716,available
+Philipp Sander,Philipp Sander,Borussia Mgladbach,Bundesliga,DM,28.0,2026-05-03,2026-05-09,yellow,Charge,50.84,56.61,43.5,52.113,51.86,available
+Michał Skóraś,Michał Skóraś,KAA Gent,ProLeague,Unknown,26.0,2026-05-03,2026-05-10,yellow,Charge,50.839,59.947,48.0,52.821,35.0,missing_history
+Konstantinos Karetsas,Konstantinos Karetsas,KRC Genk,ProLeague,AM,18.0,2026-05-02,2026-05-10,yellow,Intensity,50.839,51.139,43.25,58.634,52.422,available
+Aleksandr Golovin,Aleksandr Golovin,As Monaco,Ligue 1,AM,29.0,2026-04-19,2026-04-25,yellow,Medical,50.831,56.887,33.75,53.903,67.76,available
+Carlens Arcus,Carlens Arcus,Angers,Ligue 1,RB,29.0,2026-03-07,2026-03-14,yellow,Charge,50.83,61.111,42.0,53.5,43.476,available
+Mihailo Ivanović,Mihailo Ivanović,Millwall,Championship,CF,21.0,2026-05-08,2026-05-11,yellow,Recovery,50.826,53.954,55.844,50.548,35.0,missing_history
+Shunsuke Mito,Shunsuke Mito,Sparta Rotterdam,Eredivisie,LW,23.0,2026-05-03,2026-05-10,yellow,Medical,50.826,56.93,38.75,49.166,65.534,available
+Eberechi Eze,Eberechi Eze,Arsenal,Premier,AM,27.0,2026-04-25,2026-04-29,yellow,Charge,50.824,54.148,47.062,52.229,49.357,available
+Antonio Blanco,Antonio Blanco,Deportivo Alaves,LaLiga,DM,25.0,2026-04-21,2026-04-25,yellow,Charge,50.823,63.105,39.25,54.034,44.051,available
+Nahuel Molina,Nahuel Molina,Atletico Madrid,LaLiga,RB,28.0,2026-05-05,2026-05-09,yellow,Recovery,50.811,47.278,58.125,49.794,44.941,available
+Sofiane Diop,Sofiane Diop,Nice,Ligue 1,LW,25.0,2026-04-22,2026-04-26,yellow,Intensity,50.81,51.138,50.5,53.599,46.124,available
+Henry Lawrence,Henry Lawrence,Standard Liège,ProLeague,RB,24.0,2026-05-03,2026-05-08,yellow,Charge,50.805,56.982,45.058,47.031,56.234,available
+Stefano Moreo,Stefano Moreo,Pisa,SerieA,CF,32.0,2026-05-01,2026-05-10,yellow,Charge,50.782,61.362,42.5,56.206,37.148,available
+Ilaix Moriba,Ilaix Moriba,Celta Vigo,LaLiga,CM,23.0,2026-05-03,2026-05-09,yellow,Charge,50.773,59.137,44.25,51.876,45.253,available
+Róbert Boženík,Róbert Boženík,Stoke City,Championship,CF,26.0,2026-04-25,2026-05-02,yellow,Medical,50.77,47.833,44.344,57.669,58.001,available
+Sandro Tonali,Sandro Tonali,Newcastle United,Premier,DM,26.0,2026-04-18,2026-04-25,yellow,Charge,50.766,58.42,38.625,57.314,48.824,available
+Moise Kean,Moise Kean,Fiorentina,SerieA,CF,26.0,2026-03-31,2026-04-04,yellow,Medical,50.765,48.017,55.25,39.926,65.357,available
+Olivier Deman,Olivier Deman,Sv Werder Bremen,Bundesliga,LB,26.0,2026-05-02,2026-05-09,yellow,Charge,50.757,58.116,43.25,52.887,47.506,available
+Hassane Kamara,Hassane Kamara,Udinese,SerieA,LB,32.0,2026-05-02,2026-05-09,yellow,Medical,50.755,53.257,44.25,53.045,54.942,available
+Nacho Fernández,Nacho Fernández,Al-Qadsiah,SaudiProLeague,AM,36.0,2026-05-03,2026-05-09,yellow,Charge,50.754,58.555,42.844,54.875,44.104,available
+Fashion Sakala,Fashion Sakala,Al-Fayha,SaudiProLeague,LW,29.0,2026-05-04,2026-05-09,yellow,Charge,50.749,58.093,42.8,52.003,49.87,available
+Jobe Bellingham,Jobe Bellingham,Borussia Dortmund,Bundesliga,CM,20.0,2026-05-03,2026-05-08,yellow,Charge,50.739,58.873,44.625,54.062,41.164,available
+Tom Reyners,Tom Reyners,Lommel SK,ProLeague,RW,26.0,2026-05-02,2026-05-09,yellow,Charge,50.728,59.619,46.5,54.571,35.0,missing_history
+Gerard Martín,Gerard Martín,Barcelona,LaLiga,LB,24.0,2026-05-02,2026-05-10,yellow,Charge,50.72,55.465,43.688,51.356,54.237,available
+John McGinn,John McGinn,Aston Villa,Premier,CM,31.0,2026-04-19,2026-04-25,yellow,Intensity,50.713,52.085,48.938,52.446,48.634,available
+Victor Edvardsen,Victor Edvardsen,Go Ahead Eagles,Eredivisie,CF,30.0,2026-05-03,2026-05-10,yellow,Charge,50.71,66.725,38.25,55.872,35.0,missing_history
+Felippe Cardoso,Felippe Cardoso,Al-Najma SC,SaudiProLeague,CF,27.0,2026-05-04,2026-05-09,yellow,Charge,50.707,61.054,44.25,51.496,41.611,available
+Jakob Breum,Jakob Breum,Go Ahead Eagles,Eredivisie,AM,22.0,2026-05-03,2026-05-10,yellow,Charge,50.697,57.748,39.75,52.846,54.904,available
+Adrien Truffert,Adrien Truffert,Bournemouth,Premier,LB,24.0,2026-04-18,2026-04-22,yellow,Charge,50.689,58.818,43.25,54.344,43.217,available
+Kiernan Dewsbury-Hall,Kiernan Dewsbury-Hall,Everton,Premier,CM,27.0,2026-04-19,2026-04-25,yellow,Charge,50.685,60.547,37.688,55.238,49.369,available
+Scott McTominay,Scott McTominay,Napoli,SerieA,CM,29.0,2026-05-02,2026-05-11,yellow,Medical,50.668,59.196,35.5,51.856,61.969,available
+Mansour Hamzi,Mansour Hamzi,Al-Khaleej,SaudiProLeague,RW,32.0,2026-05-02,2026-05-05,yellow,Recovery,50.664,49.4,62.35,47.557,35.0,missing_history
+Sami Lahssaini,Sami Lahssaini,RAAL La Louvière,ProLeague,CM,27.0,2026-05-03,2026-05-09,yellow,Charge,50.658,57.204,49.75,47.336,44.914,available
+Michael Folorunsho,Michael Folorunsho,Cagliari,SerieA,CM,28.0,2026-05-03,2026-05-09,yellow,Medical,50.653,52.44,42.0,53.288,59.994,available
+Ante Budimir,Ante Budimir,Osasuna,LaLiga,CF,34.0,2026-05-02,2026-05-08,yellow,Charge,50.648,61.04,45.0,52.047,38.825,available
+Alemão,Alemão,Rayo Vallecano,LaLiga,DM,28.0,2026-04-23,2026-04-26,yellow,Recovery,50.647,43.486,62.25,54.707,35.0,missing_history
+Álex Jiménez,Álex Jiménez,Bournemouth,Premier,RB,21.0,2026-04-18,2026-04-22,yellow,Intensity,50.64,54.45,43.312,60.023,42.037,available
+Adam Forshaw,Adam Forshaw,Blackburn Rovers,Championship,CM,34.0,2026-04-22,2026-05-02,yellow,Medical,50.629,56.486,38.438,46.408,70.336,available
+Axel Witsel,Axel Witsel,Girona Fc,LaLiga,DM,37.0,2026-04-21,2026-04-25,yellow,Charge,50.626,57.607,38.25,53.625,56.415,available
+Yacine Adli,Yacine Adli,Al-Shabab,SaudiProLeague,Unknown,25.0,2026-05-07,2026-05-11,yellow,Charge,50.622,59.307,50.062,50.246,35.0,missing_history
+Christoph Baumgartner,Christoph Baumgartner,Rb Leipzig,Bundesliga,AM,26.0,2026-05-02,2026-05-09,yellow,Charge,50.613,61.034,41.75,54.318,41.323,available
+Roger Ibañez,Roger Ibañez,Al-Ahli,SaudiProLeague,Unknown,27.0,2026-05-06,2026-05-11,yellow,Charge,50.605,56.612,51.75,51.387,35.0,missing_history
+Marshall Munetsi,Marshall Munetsi,Paris Fc,Ligue 1,CM,29.0,2026-04-19,2026-04-26,yellow,Charge,50.604,59.637,39.188,52.432,52.325,available
+Rômulo,Rômulo,Rb Leipzig,Bundesliga,CF,24.0,2026-05-02,2026-05-09,yellow,Charge,50.596,56.058,41.75,55.543,49.118,available
+Davide Zappacosta,Davide Zappacosta,Atalanta,SerieA,RM,33.0,2026-05-02,2026-05-10,yellow,Charge,50.593,56.574,46.125,49.489,49.405,available
+Ali Youssef,Ali Youssef,Nantes,Ligue 1,CF,24.0,2026-04-22,2026-04-26,yellow,Charge,50.59,55.054,49.875,47.795,47.755,available
+Lennard Hartjes,Lennard Hartjes,Excelsior,Eredivisie,CM,23.0,2026-05-02,2026-05-10,yellow,Charge,50.586,55.921,44.25,51.877,50.437,available
+Elias Mokwana,Elias Mokwana,Al-Hazem,SaudiProLeague,RW,26.0,2026-05-02,2026-05-09,yellow,Medical,50.582,53.137,48.15,47.877,54.845,available
+Ewoud Pletinckx,Ewoud Pletinckx,Oud-Heverlee Leuven,ProLeague,CB,25.0,2026-05-02,2026-05-08,yellow,Charge,50.579,54.023,49.75,50.075,46.188,available
+Antonio Rüdiger,Antonio Rüdiger,Real Madrid,LaLiga,CB,33.0,2026-05-03,2026-05-10,yellow,Medical,50.576,54.92,39.188,49.198,66.959,available
+Johan Mojica,Johan Mojica,Mallorca,LaLiga,LB,33.0,2026-04-21,2026-04-25,yellow,Intensity,50.571,51.325,42.188,63.546,44.207,available
+Ilyas Chaira,Ilyas Chaira,Real Oviedo,LaLiga,LW,25.0,2026-04-23,2026-04-26,yellow,Charge,50.569,56.511,49.938,50.165,40.619,available
+Steve Ngoura,Steve Ngoura,Cercle Brugge,ProLeague,CF,21.0,2026-04-24,2026-05-01,yellow,Intensity,50.566,48.166,47.0,60.003,46.771,available
+James Ward-Prowse,James Ward-Prowse,Burnley,Premier,CM,31.0,2026-04-19,2026-04-22,yellow,Intensity,50.566,52.989,51.625,57.598,31.881,available
+Flávio Nazinho,Flávio Nazinho,Cercle Brugge,ProLeague,Unknown,22.0,2026-05-01,2026-05-09,yellow,Charge,50.564,62.688,43.25,54.13,35.0,missing_history
+Myziane Maolida,Myziane Maolida,Al-Kholood,SaudiProLeague,Unknown,27.0,2026-01-13,2026-01-17,yellow,Intensity,50.562,49.418,47.062,65.471,35.0,missing_history
+Trai Hume,Trai Hume,Sunderland,Premier,RB,24.0,2026-04-19,2026-04-24,yellow,Intensity,50.561,55.345,42.0,64.431,35.0,missing_history
+Emile Smith Rowe,Emile Smith Rowe,Fulham,Premier,AM,25.0,2026-04-18,2026-04-25,yellow,Intensity,50.56,48.677,39.375,65.369,52.018,available
+Elliot Anderson,Elliot Anderson,Nottingham Forest,Premier,CM,23.0,2026-04-19,2026-04-24,yellow,Charge,50.559,58.071,42.0,56.877,42.121,available
+Jakub Kamiński,Jakub Kamiński,1 Fc Koln,Bundesliga,LW,23.0,2026-05-02,2026-05-10,yellow,Charge,50.556,66.808,37.846,55.64,35.0,missing_history
+Mattia Zaccagni,Mattia Zaccagni,Lazio,SerieA,LW,30.0,2026-04-22,2026-05-04,yellow,Medical,50.555,55.473,38.625,53.939,58.938,available
+Kai Havertz,Kai Havertz,Arsenal,Premier,CF,26.0,2026-04-19,2026-04-25,yellow,Medical,50.551,51.499,45.75,53.292,53.689,available
+Kaj Sierhuis,Kaj Sierhuis,Fortuna Sittard,Eredivisie,CF,28.0,2026-05-03,2026-05-10,yellow,Charge,50.549,56.943,41.25,53.243,51.868,available
+Sem van Duijn,Sem van Duijn,Sc Telstar,Eredivisie,CF,22.0,2026-05-02,2026-05-10,yellow,Charge,50.541,65.956,35.625,53.613,44.423,available
+Abdulaziz Al-Aliwa,Abdulaziz Al-Aliwa,Al-Kholood,SaudiProLeague,LW,22.0,2026-05-08,2026-05-12,yellow,Charge,50.537,58.555,47.2,54.24,35.0,missing_history
+Jaydee Canvot,Jaydee Canvot,Crystal Palace,Premier,CB,19.0,2026-04-20,2026-04-25,yellow,Intensity,50.536,54.229,47.25,59.369,35.0,missing_history
+Ismael Saibari,Ismael Saibari,Psv Eindhoven,Eredivisie,AM,25.0,2026-04-04,2026-04-11,yellow,Charge,50.534,58.903,44.75,50.486,45.442,available
+Ibrahim Karamoko,Ibrahim Karamoko,Standard Liège,ProLeague,CB,24.0,2026-05-03,2026-05-08,yellow,Intensity,50.533,44.116,45.25,59.601,58.82,available
+Anthony Valencia,Anthony Valencia,Royal Antwerp FC,ProLeague,RW,22.0,2026-05-03,2026-05-10,yellow,Charge,50.531,56.42,42.0,55.892,46.876,available
+Kodai Sano,Kodai Sano,Nec Nijmegen,Eredivisie,CM,22.0,2026-05-02,2026-05-10,yellow,Charge,50.525,55.016,46.25,52.286,47.16,available
+Carlos Espí,Carlos Espí,Levante Ud,LaLiga,CF,20.0,2026-04-23,2026-04-27,yellow,Charge,50.524,58.309,39.375,53.559,52.192,available
+Chemsdine Talbi,Chemsdine Talbi,Sunderland,Premier,RW,21.0,2026-04-19,2026-04-24,yellow,Intensity,50.52,52.956,42.0,62.42,42.855,available
+Moussa Baradji,Moussa Baradji,Blackburn Rovers,Championship,CM,25.0,2026-04-22,2026-05-02,yellow,Charge,50.511,56.318,39.938,54.448,53.483,available
+Zé Pedro,Zé Pedro,Cagliari,SerieA,CB,28.0,2026-05-03,2026-05-09,yellow,Intensity,50.509,50.049,42.0,60.992,50.977,available
+Vladimír Coufal,Vladimír Coufal,Tsg Hoffenheim,Bundesliga,RB,33.0,2026-05-02,2026-05-09,yellow,Charge,50.508,59.316,42.25,53.526,44.38,available
+Mitchell Van Bergen,Mitchell Van Bergen,Sparta Rotterdam,Eredivisie,RW,26.0,2026-05-03,2026-05-10,yellow,Medical,50.508,57.108,36.75,49.482,66.532,available
+Kristian Thorstvedt,Kristian Thorstvedt,Sassuolo,SerieA,CM,27.0,2026-05-03,2026-05-08,yellow,Charge,50.506,59.446,42.75,52.51,44.795,available
+Roberto Gagliardini,Roberto Gagliardini,Hellas Verona,SerieA,CM,32.0,2026-05-03,2026-05-10,yellow,Charge,50.494,58.999,39.0,55.275,48.505,available
+Tanner Tessmann,Tanner Tessmann,Olympique Lyonnais,Ligue 1,DM,24.0,2026-04-19,2026-04-25,yellow,Intensity,50.492,45.511,46.75,65.554,42.834,available
+Rasmus Højlund,Rasmus Højlund,Napoli,SerieA,CF,23.0,2026-05-02,2026-05-11,yellow,Charge,50.485,63.801,38.25,50.571,48.183,available
+Mathis Suray,Mathis Suray,Go Ahead Eagles,Eredivisie,LW,24.0,2026-05-03,2026-05-10,yellow,Charge,50.473,57.744,39.75,54.688,50.349,available
+Georginio Wijnaldum,Georginio Wijnaldum,Al-Ettifaq,SaudiProLeague,CM,35.0,2026-05-04,2026-05-09,yellow,Charge,50.469,56.805,44.5,53.625,44.472,available
+Mitchell Weiser,Mitchell Weiser,Sv Werder Bremen,Bundesliga,RB,32.0,2025-05-10,2025-05-17,yellow,Charge,50.459,60.355,42.25,55.233,39.125,available
+Matt Targett,Matt Targett,Middlesbrough,Championship,LB,30.0,2026-05-09,2026-05-12,yellow,Recovery,50.457,50.918,54.062,48.379,45.789,available
+Jordan Torunarigha,Jordan Torunarigha,Hamburger Sv,Bundesliga,CB,28.0,2026-05-02,2026-05-10,yellow,Charge,50.455,57.565,43.688,50.87,49.079,available
+Thomas Kristensen,Thomas Kristensen,Udinese,SerieA,CB,24.0,2026-05-02,2026-05-09,yellow,Charge,50.45,56.494,44.25,48.496,54.021,available
+Lorenzo Bernasconi,Lorenzo Bernasconi,Atalanta,SerieA,LM,22.0,2026-04-18,2026-04-22,yellow,Charge,50.444,60.257,46.875,52.607,34.35,available
+Mohammed Al-Khabrani,Mohammed Al-Khabrani,Al-Khaleej,SaudiProLeague,Unknown,32.0,2026-05-05,2026-05-09,yellow,Charge,50.444,57.044,53.062,48.647,35.0,missing_history
+Hennes Behrens,Hennes Behrens,1 Fc Heidenheim,Bundesliga,LB,21.0,2026-05-02,2026-05-10,yellow,Charge,50.442,56.365,40.5,53.961,52.614,available
+Shogo Taniguchi,Shogo Taniguchi,Sint-Truidense VV,ProLeague,CB,34.0,2026-05-02,2026-05-09,yellow,Charge,50.433,53.826,49.0,50.075,47.11,available
+Evann Guessand,Evann Guessand,Crystal Palace,Premier,RW,24.0,2026-03-31,2026-04-09,yellow,Charge,50.429,60.287,41.25,51.536,47.227,available
+Mathew Ryan,Mathew Ryan,Levante Ud,LaLiga,GK,34.0,2026-04-23,2026-04-27,yellow,Charge,50.421,60.494,39.375,54.857,44.974,available
+Rocco Reitz,Rocco Reitz,Borussia Mgladbach,Bundesliga,CM,23.0,2026-05-03,2026-05-09,yellow,Charge,50.421,59.464,43.312,53.44,41.517,available
+Gyan de Regt,Gyan de Regt,Excelsior,Eredivisie,LW,22.0,2026-05-02,2026-05-10,yellow,Charge,50.411,61.649,44.25,53.564,35.0,missing_history
+Manuel Akanji,Manuel Akanji,Inter,SerieA,CB,30.0,2026-05-03,2026-05-09,yellow,Charge,50.41,57.959,44.0,52.525,44.608,available
+Joachim Andersen,Joachim Andersen,Fulham,Premier,CB,29.0,2026-04-18,2026-04-25,yellow,Charge,50.389,58.266,39.375,55.026,48.935,available
+Francis Coquelin,Francis Coquelin,Nantes,Ligue 1,DM,34.0,2026-04-11,2026-04-19,yellow,Medical,50.383,45.546,41.25,59.315,63.438,available
+Pacha,Pacha,Rayo Vallecano,LaLiga,CM,34.0,2026-04-23,2026-04-26,yellow,Recovery,50.383,49.456,61.188,47.76,35.0,missing_history
+Kevin De Bruyne,Kevin De Bruyne,Napoli,SerieA,AM,34.0,2026-04-24,2026-05-02,yellow,Medical,50.371,54.631,41.5,51.6,57.546,available
+Vito van Crooij,Vito van Crooij,Sparta Rotterdam,Eredivisie,AM,30.0,2026-05-03,2026-05-10,yellow,Charge,50.363,57.588,38.75,51.672,56.961,available
+Steven Berghuis,Steven Berghuis,Ajax,Eredivisie,RW,34.0,2026-05-02,2026-05-10,yellow,Medical,50.349,49.927,42.375,47.148,72.474,available
+Nico Williams,Nico Williams,Athletic Club,LaLiga,LW,23.0,2026-05-02,2026-05-10,yellow,Medical,50.336,50.709,41.625,50.672,66.453,available
+Bazoumana Touré,Bazoumana Touré,Tsg Hoffenheim,Bundesliga,LW,20.0,2026-05-02,2026-05-09,yellow,Charge,50.333,63.17,42.462,53.576,35.0,missing_history
+Ben Davies,Ben Davies,Oxford United,Championship,CB,30.0,2026-02-07,2026-02-10,yellow,Medical,50.326,37.028,62.125,36.503,76.361,available
+Lewis Miller,Lewis Miller,Blackburn Rovers,Championship,RB,25.0,2026-02-07,2026-02-14,yellow,Charge,50.325,53.836,46.875,48.382,53.444,available
+Hakon Arnar Haraldsson,Hakon Arnar Haraldsson,Lille,Ligue 1,AM,23.0,2026-04-18,2026-04-26,yellow,Charge,50.325,60.544,42.375,53.741,40.091,available
+Weston McKennie,Weston McKennie,Juventus,SerieA,CM,27.0,2026-05-03,2026-05-09,yellow,Charge,50.32,58.199,44.0,51.032,46.014,available
+Mees De Wit,Mees De Wit,Az Alkmaar,Eredivisie,LB,28.0,2026-05-03,2026-05-10,yellow,Intensity,50.319,51.278,35.75,68.44,47.337,available
+Noe Lebreton,Noe Lebreton,Nec Nijmegen,Eredivisie,AM,22.0,2026-05-02,2026-05-10,yellow,Charge,50.318,58.79,46.25,54.226,35.0,missing_history
+Boy Kemper,Boy Kemper,Nac Breda,Eredivisie,LB,26.0,2026-05-02,2026-05-11,yellow,Charge,50.316,57.381,41.5,52.699,49.85,available
+Ozan Kabak,Ozan Kabak,Tsg Hoffenheim,Bundesliga,CB,26.0,2026-05-02,2026-05-09,yellow,Charge,50.3,57.505,45.0,50.597,45.997,available
+Joaquin Seys,Joaquin Seys,Club Brugge KV,ProLeague,LB,21.0,2026-05-03,2026-05-09,yellow,Charge,50.294,53.847,49.75,46.031,51.383,available
+Marcos Senesi,Marcos Senesi,Bournemouth,Premier,CB,29.0,2026-04-18,2026-04-22,yellow,Charge,50.279,57.914,43.312,53.229,44.023,available
+Gabriel Martinelli,Gabriel Martinelli,Arsenal,Premier,LW,24.0,2026-04-25,2026-04-29,yellow,Intensity,50.275,50.74,47.062,54.97,47.942,available
+Boubacar Traoré,Boubacar Traoré,Metz,Ligue 1,DM,24.0,2026-03-01,2026-03-08,yellow,Intensity,50.258,54.612,38.75,56.126,54.785,available

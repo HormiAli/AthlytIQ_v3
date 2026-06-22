@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Environnements virtuels
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.DS_Store
+
+# Configuration locale des assistants
+.agents/
+.codex/
+
+# Données brutes et datasets générés
+DATA_PIPELINE/SCRAPPING/data/raw/
+DATA_PIPELINE/NETTOYAGE/data/*.csv
+artifacts/datasets/*.csv
+data/processed/*.csv
+
+# Logs
+*.log
+output.log
+
+# Sous-dépôts Git (opendata a son propre .git)
+
+# Modèles ML sauvegardés (trop lourds pour GitHub > 100MB)
+# Ces fichiers sont régénérés via : python LM/models/train.py
+LM/models/saved/*.joblib
+LM/models/benchmark/**/*.joblib
+
+# Dataset traité (régénéré via run_all.sh)
+data/processed/features_dataset.csv
+
+# Scripts de debug/test temporaires
+scratch/test_*.py
+scratch/check_*.py
+scratch/audit_*.py

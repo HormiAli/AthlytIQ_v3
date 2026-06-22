@@ -1,0 +1,10 @@
+League,players_count,valid_scores_count,avg_fatigue_score,median_fatigue_score,max_fatigue_score,red_alerts,orange_alerts,yellow_alerts,alert_players_count,alert_rate,reliable_summary
+Championship,246,246,48.036,49.122,59.263,18,16,53,87,35.37,True
+ProLeague,155,155,47.857,49.437,56.597,4,18,40,62,40.0,True
+Bundesliga,254,254,47.251,48.296,59.456,19,14,54,87,34.25,True
+LaLiga,283,283,47.211,47.573,57.852,11,15,48,74,26.15,True
+Ligue 1,263,263,47.051,48.077,62.933,17,15,47,79,30.04,True
+Premier,297,297,46.74,47.56,57.995,12,21,55,88,29.63,True
+SerieA,281,281,46.178,47.085,56.758,6,7,46,59,21.0,True
+Eredivisie,245,245,46.044,47.157,56.615,4,4,41,49,20.0,True
+SaudiProLeague,258,258,45.76,47.474,57.968,6,5,41,52,20.16,True

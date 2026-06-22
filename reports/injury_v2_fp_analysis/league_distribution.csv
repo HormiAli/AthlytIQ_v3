@@ -1,0 +1,19 @@
+group,League,count,share
+top_false_positive,Premier,1242,0.2484
+top_false_positive,Bundesliga,800,0.16
+top_false_positive,SerieA,777,0.1554
+top_false_positive,LaLiga,674,0.1348
+top_false_positive,Ligue 1,576,0.1152
+top_false_positive,ProLeague,304,0.0608
+top_false_positive,Championship,260,0.052
+top_false_positive,Eredivisie,218,0.0436
+top_false_positive,SaudiProLeague,149,0.0298
+true_positive,SerieA,419,0.22896174863387977
+true_positive,Premier,353,0.19289617486338798
+true_positive,Bundesliga,321,0.17540983606557378
+true_positive,Ligue 1,234,0.12786885245901639
+true_positive,Eredivisie,152,0.08306010928961749
+true_positive,ProLeague,133,0.0726775956284153
+true_positive,LaLiga,118,0.06448087431693988
+true_positive,Championship,67,0.0366120218579235
+true_positive,SaudiProLeague,33,0.018032786885245903

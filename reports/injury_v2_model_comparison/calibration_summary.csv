@@ -1,0 +1,5 @@
+model,ece_10_bins
+Logistic Regression,0.3679002172957523
+Random Forest,0.37615751533885267
+Gradient Boosting,0.18896296435505427
+CatBoost,0.33276993485133044

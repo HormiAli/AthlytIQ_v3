@@ -1,0 +1,6 @@
+metric,count,share_of_top_5000_fp
+FP@30D,5000,1.0
+FP devenus TP@60D,332,0.0664
+FP devenus TP@90D,375,0.075
+FP devenus TP saison,375,0.075
+Restent FP fin saison,4625,0.925

@@ -1,0 +1,19 @@
+{
+  "best_by_pr_auc": {
+    "model": "Gradient Boosting",
+    "roc_auc": 0.7279859180249707,
+    "pr_auc": 0.1602053318933793,
+    "brier_score": 0.12112119666880045,
+    "precision_at_0_60": 0.20522117476432197,
+    "recall_at_0_60": 0.1546448087431694,
+    "f1_at_0_60": 0.1763789342474291,
+    "balanced_accuracy_at_0_60": 0.553569641162361,
+    "predicted_positive_rate_at_0_60": 0.05537930203606281
+  },
+  "catboost_vs_gradient_boosting": {
+    "delta_roc_auc": 0.012577590725517451,
+    "delta_pr_auc": -0.0017041179090935554,
+    "delta_brier_improvement": -0.10759624839007656,
+    "significant_gain": false
+  }
+}

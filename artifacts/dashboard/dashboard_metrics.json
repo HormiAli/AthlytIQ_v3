@@ -1,0 +1,19 @@
+{
+  "source_rows": 34230,
+  "total_players": 2282,
+  "teams": 163,
+  "leagues": 9,
+  "reliable_teams_count": 160,
+  "unreliable_teams_count": 3,
+  "reliable_leagues_count": 9,
+  "unreliable_leagues_count": 0,
+  "alerts": {
+    "red": 97,
+    "orange": 115,
+    "yellow": 425,
+    "normal": 1645
+  },
+  "global_average_fatigue_score": 46.852,
+  "missing_fatigue_score_players": 0,
+  "latest_selection_rule": "latest row per player with non-null AthltyQ_Fatigue_Index"
+}
