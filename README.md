@@ -1,52 +1,34 @@
-# AthlytIQ — MedSport Intelligence Platform
+# AthlytIQ — Sports Analytics & Machine Learning
 
-AthlytIQ est une plateforme d'intelligence médicale de pointe conçue pour le football professionnel. Elle utilise des modèles de Machine Learning (RandomForest) pour prédire la fatigue neuromusculaire et évaluer les risques de blessures des joueurs.
+AthlytIQ explore l'utilisation des données pour suivre la fatigue et les facteurs de risque liés à la charge d'entraînement dans le football. Il s'agit d'un projet expérimental de data science, et non d'un outil de diagnostic médical.
 
-## 🚀 Installation & Lancement
+## Projet
 
-### 1. Environnement
-Assurez-vous d'utiliser le virtualenv configuré :
+- Collecte, nettoyage et structuration des données de joueurs.
+- Construction de caractéristiques de charge, récupération, intensité et fragilité.
+- Calcul d'un indice de fatigue et contrôles de qualité des données.
+- API FastAPI et dashboard de visualisation pour explorer les indicateurs par joueur, équipe et championnat.
+
+La V3 s'appuie sur des exports préparés par le pipeline, avec une séparation des anciens modèles et du moteur de fatigue actuel.
+
+## Démarrage
+
 ```bash
-source .venv/bin/activate
+make install
+make fatigue
+make dashboard-exports
+make dashboard
 ```
 
-### 2. Pipeline de Données (Auto-Scraping & Training)
-Pour rafraîchir l'intégralité des données (SofaScore + Transfermarkt + Nettoyage + IA) :
-```bash
-bash run_all.sh
-```
+Dashboard : http://127.0.0.1:8081
 
-### 3. Lancement du Dashboard Medical
-```bash
-python DASHBOARD/backend.py
-```
+`make test-v3` vérifie la compilation et les endpoints de la V3.
 
-## 🖥️ Accès à l'Interface (IMPORTANT)
+## Architecture
 
-> [!CAUTION]
-> **Ne pas ouvrir index.html directement avec votre navigateur (file://).** 
-> Les appels API seront bloqués par les restrictions de sécurité du navigateur (CORS).
+- `DATA_PIPELINE/` : préparation des données.
+- `fatigue_engine/` : features, normalisation, scoring, validation et exports.
+- `DASHBOARD/` : backend et interface.
+- `artifacts/` : résultats générés.
 
-Pour accéder au dashboard, utilisez l'URL servie par le backend FastAPI :
-👉 **[http://localhost:8081](http://localhost:8081)**
-
-## 🏥 Logique de Risque Médical v3.0
-
-Le système calcule un **Medical Risk Score** composite basé sur trois piliers orthogonaux :
-1. **Fatigue IA (50%)** : Prédiction de l'épuisement neuromusculaire via RandomForest.
-2. **Historique Trauma (30%)** : Basé sur le nombre de blessures musculaires récentes et l'index de traumatisme.
-3. **Stress de Charge (20%)** : Basé sur l'ACWR (Acute:Chronic Workload Ratio).
-
-### Seuils d'Alerte :
-- 🔴 **> 50%** : Risque ÉLEVÉ (Alerte Blessure / Repos Forcé)
-- 🟠 **> 15%** : Risque MODÉRÉ (Vigilance / Entraînement Adapté)
-- 🟢 **<= 15%** : Risque FAIBLE (Full Training)
-
-## 🛠️ Architecture du Projet
-- `DASHBOARD/` : Frontend HTML/JS et Backend FastAPI.
-- `DATA_PIPELINE/` : Scrapers (SofaScore/Transfermarkt) et scripts de nettoyage.
-- `LM/` : Modèles d'IA et logique de feature engineering.
-- `data/processed/` : Dataset final enrichi (`features_dataset.csv`).
-
----
-*Développé pour la haute performance athlétique.*
+Pour plus de détails, voir [README V3](README_V3.md) et [documentation V3](DOCUMENTATION_V3.md).
